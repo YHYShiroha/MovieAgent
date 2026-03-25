@@ -1,0 +1,6 @@
+collection_name: movie_agent
+persist_directory: db
+top-k: 20
+data_path: data
+md5_hex_store: md5.text
+allow_knowledge_file_type: ["csv"]
